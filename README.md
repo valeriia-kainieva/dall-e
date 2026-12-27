@@ -1,1 +1,1 @@
-# dall-e
+Experimenting with AI-generated images using Python and the DALL·E API, **adapting existing code by itProger (@gosha_dudar)**. Exploring **ChatGPT**, a generative AI tool that gained widespread attention in spring 2023.
